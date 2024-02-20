@@ -4,17 +4,17 @@
 |----------------|-------------|---------------|-------------------|
 | Hauptseite     | Homepage    | 主页          | الصفحة الرئيسية  |
 | DIY            | DIY         | DIY           | القيام بذلك بنفسك |
-| Bildergalerie  | Image Library | 图片库         | مكتبة الصور       |
-| GIFs           | Animated GIFs| 动态图          | الصور المتحركة    |
-| Bilder         | Images      | 静态图          | الصور              |
+| Bildergalerie  | Gallery | 图片库         | مكتبة الصور       |
+| GIFs           | Animation| 动态图          | الصور المتحركة    |
+| Bilder         | Image      | 静态图          | الصور              |
 | Text           | Text        | 文字          | النص               |
-| Einstellungen  | Settings    | 设置          | الإعدادات         |
+| Einstellungen  | Setting    | 设置          | الإعدادات         |
 | Verbindung     | Connect     | 连接          | الاتصال           |
 | Bilderliste    | Image List  | 图片列表       | قائمة الصور       |
-| Spracheinstellungen | Language Settings | 语言设置 | إعدادات اللغة    |
+| Spracheinstellungen | Language Setting | 语言设置 | إعدادات اللغة    |
 | Bluetooth-Upgrade | Bluetooth Upgrade | 蓝牙升级 | ترقية البلوتوث   |
 | Geräteinformationen | Device Information | 设备信息 | معلومات الجهاز   |
-| Bluetooth-Geräte | Bluetooth Devices | 蓝牙设备 | أجهزة البلوتوث    |
+| Bluetooth-Geräte | Bluetooth Device | 蓝牙设备 | أجهزة البلوتوث    |
 | Scannen        | Scan        | 扫描          | فحص               |
 | Verbinden      | Connect     | 连接          | الاتصال           |
 | Verbunden      | Connected   | 已连接         | متصل              |
@@ -28,12 +28,12 @@
 | Lokales Hochladen | Local Upload | 本地上传       | تحميل محلي        |
 | Abbrechen      | Cancel      | 取消          | إلغاء             |
 | Bestätigen     | Confirm     | 确认          | تأكيد             |
-| Beliebt        | Popular     | 热门          | شائع              |
+| Beliebt        | Hot     | 热门          | شائع              |
 | MEME           | MEME        | MEME          | ميمي               |
 | Text           | Text        | 文字          | النص               |
-| Sport          | Sports      | 体育          | الرياضة           |
+| Sport          | Sport      | 体育          | الرياضة           |
 | Natur          | Nature      | 自然          | الطبيعة           |
-| Haustiere      | Pets        | 宠物          | الحيوانات الأليفة |
+| Haustiere      | Pet        | 宠物          | الحيوانات الأليفة |
 | Musik          | Music       | 音乐          | الموسيقى           |
 | Schriftart     | Font        | 字体          | الخط               |
 | Größe          | Size        | 大小          | حجم               |
