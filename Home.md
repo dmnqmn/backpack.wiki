@@ -1,55 +1,65 @@
-以下是所提供的词汇表在德语、英语、中文简体、阿拉伯语中的翻译：
+下表列出了您提供的词语的中文简体、德语、英语、阿拉伯语、日语、泰国语、葡萄牙语、波兰语、韩语、西班牙语、越南语、中文繁体、意大利语、乌克兰语、捷克语和法语翻译：
 
-| 德语           | 英语        | 中文简体      | 阿拉伯语          |
-|----------------|-------------|---------------|-------------------|
-| Hauptseite     | Homepage    | 主页          | الصفحة الرئيسية  |
-| DIY            | DIY         | DIY           | القيام بذلك بنفسك |
-| Bildergalerie  | Gallery | 图片库         | مكتبة الصور       |
-| GIFs           | Animation| 动态图          | الصور المتحركة    |
-| Bilder         | Image      | 静态图          | الصور              |
-| Text           | Text        | 文字          | النص               |
-| Einstellungen  | Setting    | 设置          | الإعدادات         |
-| Verbindung     | Connect     | 连接          | الاتصال           |
-| Bilderliste    | Image List  | 图片列表       | قائمة الصور       |
-| Spracheinstellungen | Language Setting | 语言设置 | إعدادات اللغة    |
-| Bluetooth-Upgrade | Bluetooth Upgrade | 蓝牙升级 | ترقية البلوتوث   |
-| Geräteinformationen | Device Information | 设备信息 | معلومات الجهاز   |
-| Bluetooth-Geräte | Bluetooth Device | 蓝牙设备 | أجهزة البلوتوث    |
-| Scannen        | Scan        | 扫描          | فحص               |
-| Verbinden      | Connect     | 连接          | الاتصال           |
-| Verbunden      | Connected   | 已连接         | متصل              |
-| Nicht verbunden | Not Connected | 未连接       | غير متصل          |
-| Löschen        | Delete      | 删除          | حذف               |
-| Senden         | Send        | 发送          | إرسال             |
-| Alle auswählen | Select All  | 选择全部       | حدد الكل           |
-| Upgrade starten | Start Upgrade | 开始升级       | بدء الترقية       |
-| KI-Generierung | AI Generation | AI生成        | إنشاء الذكاء الاصطناعي |
-| AI-Sprachgenerierung | AI Voice Generation | AI语音生成 | إنشاء صوت الذكاء الاصطناعي |
-| Lokales Hochladen | Local Upload | 本地上传       | تحميل محلي        |
-| Abbrechen      | Cancel      | 取消          | إلغاء             |
-| Bestätigen     | Confirm     | 确认          | تأكيد             |
-| Beliebt        | Hot     | 热门          | شائع              |
-| MEME           | MEME        | MEME          | ميمي               |
-| Text           | Text        | 文字          | النص               |
-| Sport          | Sport      | 体育          | الرياضة           |
-| Natur          | Nature      | 自然          | الطبيعة           |
-| Haustiere      | Pet        | 宠物          | الحيوانات الأليفة |
-| Musik          | Music       | 音乐          | الموسيقى           |
-| Schriftart     | Font        | 字体          | الخط               |
-| Größe          | Size        | 大小          | حجم               |
-| Position       | Position    | 位置          | الموضع            |
-| Stil           | Style       | 样式          | النمط             |
-| Farbe          | Color       | 颜色          | اللون             |
-| Hintergrundfarbe | Background Color | 背景颜色 | لون الخلفية       |
-| Fixieren       | Fix         | 固定          | تثبيت             |
-| Nach links     | Move Left   | 左移          | انتقل لليسار      |
-| Nach rechts    | Move Right  | 右移          | انتقل لليمين      |
-| Nach oben      | Move Up     | 向上          | انتقل لأعلى       |
-| Nach unten     | Move Down   | 向下          | انتقل لأسفل       |
-| Blinken        | Blink       | 闪烁          | وميض              |
-| Atmen          | Breathe     | 呼吸          | التنفس            |
-| Schneeflocke   | Snowflake   | 雪花          | ندفة الثلج        |
-| Laser          | Laser       | 镭射          | الليزر            |
-| Links ausrichten | Left Align | 居左          | محاذاة إلى اليسار  |
-| Zentrieren     | Center      | 居中          | محاذاة إلى الوسط   |
-| Rechts ausrichten | Right Align | 居右         | محاذاة إلى اليمين  |
+| 中文简体 | 德语          | 英语           | 阿拉伯语    | 日语         | 泰国语        | 葡萄牙语     | 波兰语     | 韩语         | 西班牙语    | 越南语        | 中文繁体 | 意大利语   | 乌克兰语   | 捷克语     | 法语         |
+|---------|--------------|---------------|------------|--------------|---------------|--------------|------------|--------------|-------------|---------------|----------|------------|------------|------------|--------------|
+| 首页    | Startseite   | Home          | الصفحة الرئيسية | ホーム     | หน้าแรก        | Início       | Strona główna| 홈          | Inicio      | Trang chủ      | 主頁     | Homepage   | Домашня сторінка | Domovská stránka| Page d'accueil |
+| DIY     | Mach es selbst| DIY           | حسب | DIY         | DIY           | Faça você mesmo| Zrób to sam | DIY          | Hazlo tú mismo| Tự làm         | DIY      | Fai da te  | DIY        | DIY        | Fais-le toi-même |
+| 图库    | Bildergalerie| Gallery       | معرض الصور | ギャラリー | คลังภาพ         | Galeria      | Galeria    | 갤러리       | Galería     | Thư viện ảnh   | 圖庫     | Galleria   | Галерея    | Galerie    | Galerie      |
+| 官方活动| Offizielle Aktivitäten| Official Events | فعاليات رسمية | 公式イベント | กิจกรรมทางการ | Eventos Oficiais | Oficjalne Wydarzenia | 공식 행사 | Eventos Oficiales | Sự kiện chính thức | 官方活動 | Eventi ufficiali | Офіційні заходи | Oficiální události | Événements officiels |
+| 活动详情| Veranstaltungsdetails| Event Details | تفاصيل الحدث | イベントの詳細 | รายละเอียดกิจกรรม | Detalhes do Evento | Szczegóły wydarzenia | 이벤트 세부 정보 | Detalles del evento | Chi tiết sự kiện | 活動詳情 | Dettagli dell'evento | Деталі події | Podrobnosti o události | Détails de l'événement |
+| 动态图  | Dynamisches Bild| Animated GIF  | صورة متحركة | 動的画像    | ภาพเคลื่อนไหว     | Animação     | Obrazek animowany | 동적 이미지  | Imagen animada | Hình động      | 動態圖   | Immagine animata | Анімоване зображення | Animovaný obrázek | Image animée |
+| 静态图  | Statisches Bild| Static Image  | صورة ثابتة | 静止画像    | ภาพนิ่ง         | Imagem estática | Obraz statyczny | 정적 이미지  | Imagen estática | Hình ảnh tĩnh   | 靜態圖   | Immagine statica | Статичне зображення | Statický obrázek | Image statique |
+| 文字    | Text         | Text          | نص | テキスト   | ข้อความ           | Texto        | Tekst      | 텍스트       | Texto       | Văn bản        | 文字     | Testo      | Текст      | Text       | Texte         |
+| AI创作  | KI-Kreation  | AI Creation   | الذكاء الاصطناعي | AI作成   | การสร้าง AI       | Criação de IA | Tworzenie AI | AI 생성     | Creación de IA | Tạo AI         | AI創作  | Creazione AI | Штучний інтелект | AI tvorba | Création AI   |
+| AI语音生成| KI-Stimmen generieren| AI Voice Generation | إنتاج الصوت الذكي | AI音声生成 | สร้างเสียง AI    | Geração de Voz AI | Generowanie głosu AI | AI 음성 생성 | Generación de voz AI | Tạo giọng nói AI | AI語音生成 | Generazione vocale AI | Генерація голосу AI | Generování hlasu AI | Génération vocale AI |
+| 本地上传| Lokales Hochladen| Local Upload  | تحميل محلي | ローカルアップロード | อัปโหลดท้องถิ่น   | Upload Local | Lokalne Przesyłanie | 로컬 업로드 | Carga local | Tải lên địa phương | 本地上傳 | Caricamento locale | Локальне завантаження | Lokální nahrávání | Téléchargement local |
+| 字体    | Schriftart   | Font          | الخط | フォント   | ฟอนต์           | Fonte        | Czcionka   | 글꼴         | Fuente      | Phông chữ      | 字體     | Carattere  | Шрифт      | Písmo      | Police        |
+   | 大小    | Größe        | Size          | حجم | サイズ    | ขนาด           | Tamanho      | Rozmiar    | 크기         | Tamaño      | Kích thước     | 大小     | Dimensione | Розмір     | Velikost   | Taille        |
+| 颜色    | Farbe        | Color         | لون | 色         | สี              | Cor          | Kolor      | 색깔         | Color       | Màu sắc        | 顏色     | Colore     | Колір      | Barva      | Couleur       |
+| 背景颜色| Hintergrundfarbe| Background Color | لون الخلفية | 背景色   | สีพื้นหลัง       | Cor de Fundo | Kolor Tła  | 배경색       | Color de Fondo | Màu nền        | 背景顏色 | Colore di sfondo | Колір фону | Barva pozadí | Couleur de fond |
+| 字体位置| Schriftposition| Font Position | موضع الخط | フォント位置 | ตำแหน่งฟอนต์    | Posição da Fonte | Pozycja czcionki | 글꼴 위치  | Posición de la fuente | Vị trí font | 字體位置 | Posizione del carattere | Положення шрифту | Pozice písma | Position de la police |
+| 字体特效| Texteffekte  | Font Effects  | تأثيرات الخط | フォント効果 | การเปลี่ยนแปลงตัวอักษร | Efeitos de Texto | Efekty czcionki | 글꼴 효과  | Efectos de fuente | Hiệu ứng font | 字體效果 | Effetti del testo | Ефекти шрифту | Efekty písma | Effets de police |
+| 发送    | Senden       | Send          | إرسال | 送信       | ส่ง              | Enviar       | Wyślij     | 보내기       | Enviar      | Gửi đi         | 發送     | Inviare    | Надіслати  | Odeslat    | Envoyer       |
+| 热门    | Beliebt      | Popular       | شائع | 人気       | ยอดนิยม          | Popular      | Popularne  | 인기         | Popular     | Phổ biến       | 熱門     | Popolare   | Популярний | Oblíbený   | Populaire     |
+| 宠物    | Haustier     | Pets          | حيوانات أليفة | ペット   | สัตว์เลี้ยง       | Animais de Estimação | Zwierzęta domowe | 애완 동물    | Mascotas    | Vật nuôi       | 寵物     | Animali domestici | Домашні тварини | Domácí mazlíčci | Animaux de compagnie |
+| 表情    | Ausdruck     | Emoticons     | تعبيرات | 表情       | อารมณ์           | Emoticons    | Emotikony  | 표현         | Emoticonos  | Biểu cảm        | 表情     | Emoticon   | Смайли      | Emotikony  | Emojis        |
+| 音乐    | Musik        | Music         | موسيقى | 音楽       | ดนตรี            | Música       | Muzyka     | 음악         | Música      | Âm nhạc        | 音樂     | Musica     | Музика     | Hudba      | Musique       |
+| 运动    | Sport        | Sports        | رياضة | スポーツ   | กีฬา             | Esporte      | Sport      | 스포츠       | Deporte     | Thể thao       | 運動     | Sport      | Спорт      | Sport      | Sport         |
+| 动漫    | Anime        | Anime         | أنمي | アニメ     | การ์ตูน           | Anime        | Anime      | 애니메이션   | Anime       | Phim hoạt hình  | 動漫     | Anime      | Аниме      | Anime      | Anime         |
+| 卡通    | Cartoon      | Cartoon       | كارتون | アニメーション | การ์ตูน           | Desenho Animado | Kreskówka  | 만화         | Dibujos animados | Hoạt hình | 卡通     | Cartone    | Мультфільм | Kreslený film | Dessin animé  |
+| 自然    | Natur        | Nature        | طبيعة | 自然       | ธรรมชาติ         | Natureza     | Przyroda   | 자연         | Naturaleza  | Tự nhiên       | 自然     | Natura     | Природа    | Příroda    | Nature        |
+| 设置    | Einstellungen| Settings      | إعدادات | 設定       | การตั้งค่า         | Configurações | Ustawienia | 설정         | Configuración | Cài đặt        | 設置     | Impostazioni | Налаштування| Nastavení  | Paramètres    |
+| 连接    | Verbinden    | Connect       | اتصال | 接続       | เชื่อมต่อ         | Conectar     | Połącz     | 연결         | Conectar    | Kết nối         | 連接     | Collegare  | З'єднати   | Připojit   | Connecter     |
+| 图片列表 | Bildliste   | Image List    | قائمة الصور   | 画像リスト | รายการรูป | Lista de Imagens | Lista obrazów | 이미지 목록 | Lista de imágenes | Danh sách hình  | 圖片列表 | Elenco Immagini | Список зображень | Seznam obrázků | Liste d'images |
+| 语言设置 | Spracheinstellungen | Language Settings | إعدادات اللغة | 言語設定 | การตั้งค่าภาษา | Configurações de Idioma | Ustawienia języka | 언어 설정 | Configuración de idioma | Cài đặt ngôn ngữ | 語言設定 | Impostazioni lingua | Мовні налаштування | Nastavení jazyka | Paramètres linguistiques |
+| 设备信息 | Geräteinformationen | Device Information | معلومات الجهاز | デバイス情報 | ข้อมูลอุปกรณ์ | Informações do dispositivo | Informacje o urządzeniu | 장치 정보 | Información del dispositivo | Thông tin thiết bị | 設備信息 | Informazioni sul dispositivo | Інформація про пристрій | Informace o zařízení | Informations sur l'appareil |
+| 删除     | Löschen     | Delete        | حذف            | 削除    | ลบ         | Excluir     | Usuń     | 삭제        | Eliminar     | Xoá       | 刪除     | Elimina | Видалити | Smazat | Supprimer |
+| 请输入内容 | Bitte Inhalt eingeben | Please Enter Content | الرجاء إدخال المحتوى | 内容を入力してください | โปรดใส่เนื้อหา | Por favor, digite o conteúdo | Proszę wprowadzić treść | 내용을 입력하십시오 | Por favor ingrese contenido | Vui lòng nhập nội dung | 請輸入內容 | Si prega di inserire il contenuto | Будь ласка, введіть вміст | Prosím zadejte obsah | Veuillez saisir le contenu |
+| 固定     | Fixieren    | Fixed         | ثابت           | 固定    | คงที่      | Fixo        | Stałe    | 고정        | Fijo         | Cố định    | 固定     | Fisso  | Фіксований | Pevný | Fixe |
+| 左移     | Links verschieben | Move Left     | تحريك لليسار   | 左に移動 | เลื่อนซ้าย  | Mover para a esquerda | Przesuń w lewo | 왼쪽으로 이동 | Mover a la izquierda | Di chuyển sang trái | 左移     | Sposta a sinistra | Рухати ліворуч | Pohnout doleva | Déplacer vers la gauche |
+| 右移     | Rechts verschieben | Move Right    | تحريك لليمين   | 右に移動 | เลื่อนขวา  | Mover para a direita | Przesuń w prawo | 오른쪽으로 이동 | Mover a la derecha | Di chuyển sang phải | 右移     | Sposta a destra | Рухати праворуч | Pohnout doprava | Déplacer vers la droite |
+| 向上     | Nach oben   | Move Up       | ارتفاع         | 上に移動 | เลื่อนขึ้น  | Mover para cima | Przesuń w górę | 위로 이동    | Mover hacia arriba | Di chuyển lên | 向上     | Sposta in alto | Рухатися вгору | Pohnout nahoru | Déplacer vers le haut |
+| 向下     | Nach unten  | Move Down     | إلى الأسفل     | 下に移動 | เลื่อนลง    | Mover para baixo | Przesuń w dół | 아래로 이동 | Mover hacia abajo | Di chuyển xuống | 向下     | Sposta in basso | Рухатися вниз | Pohnout dolů | Déplacer vers le bas |
+| 闪烁     | Blinken     | Blink         | وميض           | 点滅    | กระพริบ     | Piscar      | Migać    | 깜박임      | Parpadear    | Nhấp nháy | 閃爍     | Lampeggia | Блимає | Blikat | Clignoter |
+| 呼吸     | Atmen       | Breathe       | التنفس         | 呼吸    | หายใจ      | Respirar    | Oddychać | 호흡        | Respirar     | Hít thở   | 呼吸     | Respira | Дихати | Dýchat | Respirer |
+| 雪花     | Schneeflocke | Snowflake     | الثلج          | 雪片    | หิมะ       | Floco de neve | Płatek śniegu | 눈송이     | Copo de nieve | Tuyết rơi | 雪花     | Fiocco di neve | Сніжинка | Sněhová vločka | Flocon de neige |
+| 镭射    | Laser         | Laser          | ليزر          | レーザー    | เลเซอร์    | Laser        | Laser    | 레이저    | Láser          | Tia laser | 雷射        | Laser        | Лазер      | Laser     | Laser    |
+| 全选    | Alles auswählen | Select All   | تحديد الكل   | すべて選択 | เลือกทั้งหมด | Selecionar Todos | Zaznacz wszystko | 모두 선택 | Seleccionar todo | Chọn tất cả | 全選        | Seleziona tutto | Вибрати все | Vybrat vše | Sélectionner tout |
+| 语音生成 | Sprachgenerierung | Voice Generation | إنشاء صوتي | 音声生成   | การสร้างเสียง | Geração de Voz | Generowanie głosu | 음성 생성 | Generación de voz | Tạo giọng nói | 語音生成 | Generazione vocale | Генерація голосу | Generování hlasu | Génération de voix |
+| 关于    | Über          | About         | حول           | 約         | เกี่ยวกับ   | Sobre        | O         | 약           | Acerca de      | Về | 關於       | Circa        | Про       | O         | Sur      |
+| 确定    | Bestätigen     | OK            | حسنا          | OK        | ตกลง       | OK           | OK      | 확인        | OK             | Đồng ý | 確定        | OK           | Підтвердити | OK        | OK       |
+| 版本号  | Versionsnummer | Version Number | رقم الإصدار  | バージョン番号 | หมายเลขเวอร์ชัน | Número da Versão | Numer wersji | 버전 번호 | Número de Versión | Số phiên bản | 版本號 | Numero di versione | Номер версії | Verze čísla | Numéro de version |
+| 联系客服 | Kontaktieren Sie den Kundenservice | Contact Customer Service | اتصل بخدمة العملاء | カスタマーサービスに連絡する | ติดต่อฝ่ายบริการลูกค้า | Entre em contato com o suporte | Skontaktuj się z obsługą klienta | 고객 서비스 연락 | Contactar con servicio al cliente | Liên hệ Dịch vụ Khách hàng | 聯絡客服 | Contattare il servizio clienti | Зв'яжіться з обслуговуючим клієнтів | Kontaktujte zákaznickou podporu | Contacter le service client |
+| 清屏    | Löschen       | Clear         | مسح           | クリア    | ล้าง        | Limpar       | Wyczyść   | 지우기      | Borrar         | Xóa        | 清除        | Cancella     | Очистити   | Vymazat   | Effacer  |
+| 旋转    | Drehen        | Rotate        | تدوير          | 回転      | หมุน        | Girar        | Obrócić   | 회전        | Girar          | Xoay       | 旋轉        | Ruota        | Повернути | Otočit    | Tourner  |
+| 蓝牙升级 | Bluetooth-Aktualisierung | Bluetooth Upgrade | تحديث البلوتوث | ブルートゥースアップグレード | อัปเกรดบลูทูธ | Atualização Bluetooth | Aktualizacja Bluetooth | 블루투스 업그레이드 | Actualización de Bluetooth | Nâng cấp Bluetooth | 藍牙升級 | Aggiornamento Bluetooth | Оновлення Bluetooth | Aktualizace Bluetooth | Mise à jour Bluetooth |
+| 蓝牙设备 | Bluetooth-Gerät | Bluetooth Device | جهاز البلوتوث | ブルートゥースデバイス | อุปกรณ์บลูทูธ | Dispositivo Bluetooth | Urządzenie Bluetooth | 블루투스 장치 | Dispositivo Bluetooth | Thiết bị Bluetooth | 藍牙設備 | Dispositivo Bluetooth | Пристрій Bluetooth | Zařízení Bluetooth | Dispositif Bluetooth |
+| 扫描    | Scannen       | Scan          | مسح           | スキャン  | สแกน        | Digitalizar  | Skanuj   | 스캔        | Escanear       | Quét       | 掃描        | Scansione    | Сканувати | Skenovat  | Scanner  |
+| 已连接  | Verbunden     | Connected     | متصل          | 接続済み  | เชื่อมต่อ   | Conectado    | Połączono | 연결됨      | Conectado      | Đã kết nối | 已連接      | Collegato    | Підключено | Připojeno | Connecté |
+| 未连接   | Nicht verbunden | Not Connected   | غير متصل      | 未接続       | ไม่เชื่อมต่อ | Não Conectado     | Nie połączono | 연결되지 않음 | No Conectado    | Chưa kết nối | 未連接   | Non Connesso    | Не підключено | Nepřipojeno | Non Connecté |
+| 开始升级 | Upgrade starten | Start Upgrade   | بدء التحديث    | アップグレード開始 | เริ่มอัปเกรด | Iniciar Atualização | Rozpocznij aktualizację | 업그레이드 시작 | Comenzar actualización | Bắt đầu nâng cấp | 開始升級 | Inizia l'aggiornamento | Почати оновлення | Začít aktualizaci | Démarrer la mise à jour |
+| 居左     | Links ausrichten | Align Left      | محاذاة إلى اليسار | 左揃え       | ชิดซ้าย      | Alinhar à Esquerda | Wyrównaj do lewej | 왼쪽 정렬     | Alinear a la Izquierda | Căn trái    | 靠左      | Allinea a Sinistra | Вирівняти зліва | Zarovnat vlevo | Aligner à gauche |
+| 居中     | Zentriert       | Centered        | مركز          | 中央揃え     | กึ่งกลาง     | Centralizado       | Wyśrodkowany | 가운데 정렬   | Centrado        | Căn giữa    | 居中      | Centrato         | Центрувати   | Zarovnat    | Centrer   |
+| 居右     | Rechts ausrichten | Align Right    | محاذاة إلى اليمين | 右揃え       | ชิดขวา      | Alinhar à Direita | Wyrównaj do prawej | 오른쪽 정렬 | Alinear a la Derecha | Căn phải    | 靠右      | Allinea a Destra | Вирівняти справа | Zarovnat vpravo | Aligner à droite |
+
+
